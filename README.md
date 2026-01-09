@@ -2,7 +2,7 @@
 
 Example Jenkins in Docker.
 
-**Warning: THIS IS NOT SECURE. NOT A PRODUCTION DOCKERFILE.**
+Set the `JENKINS_PASS` env var when running the container.
 
 ## Authors
 
@@ -10,4 +10,4 @@ Example Jenkins in Docker.
 
 ## License
 
-This project is licensed under the [Unlicense](UNLICENSE.md).
+This project is licensed under the [Unlicense](UNLICENSE).

@@ -1,9 +1,7 @@
 FROM jenkins/jenkins
 ARG JENKINS_USER="jenkins-admin"
-ARG JENKINS_PASS="JenkinsPasswordShouldBeASuperSecretValueDoNotStoreItHere"
 ARG JENKINS_HOME="/var/lib/jenkins"
 ENV JENKINS_USER="${JENKINS_USER}"
-ENV JENKINS_PASS="${JENKINS_PASS}"
 ENV JENKINS_HOME="${JENKINS_HOME}"
 USER root
 RUN \
